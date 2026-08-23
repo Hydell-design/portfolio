@@ -1,0 +1,51 @@
+.projects {
+  padding-top: var(--space-xl);
+  padding-bottom: var(--space-xl);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.4fr;
+  grid-template-rows: repeat(2, minmax(160px, 1fr));
+  grid-template-areas:
+    "a b e"
+    "c d e";
+  gap: var(--space-lg);
+}
+
+.project-card--1 {
+  grid-area: a;
+}
+
+.project-card--2 {
+  grid-area: b;
+}
+
+.project-card--3 {
+  grid-area: c;
+}
+
+.project-card--4 {
+  grid-area: d;
+}
+
+.project-card--5 {
+  grid-area: e;
+}
+
+@media (max-width: 900px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+    grid-template-areas:
+      "a"
+      "b"
+      "c"
+      "d"
+      "e";
+  }
+
+  .project-card-media {
+    min-height: 200px;
+  }
+}
