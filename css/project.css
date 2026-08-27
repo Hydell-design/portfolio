@@ -1,0 +1,64 @@
+.project-hero {
+  padding-top: var(--space-xl);
+  padding-bottom: var(--space-lg);
+}
+
+.project-hero-media {
+  margin-top: var(--space-lg);
+  min-height: 320px;
+  border-radius: var(--radius-md);
+  background: var(--gradient-1);
+}
+
+.project-title {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 800;
+  margin-top: var(--space-sm);
+  max-width: 20ch;
+}
+
+.project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-lg);
+  margin-top: var(--space-lg);
+  padding-top: var(--space-lg);
+  padding-bottom: var(--space-lg);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.project-meta-item h4 {
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: var(--space-xs);
+}
+
+.project-body {
+  padding-top: var(--space-xl);
+  padding-bottom: var(--space-xl);
+  max-width: 70ch;
+}
+
+.project-body p {
+  margin-bottom: var(--space-md);
+}
+
+.project-body p:last-child {
+  margin-bottom: 0;
+}
+
+.project-nav-back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  color: var(--color-text-muted);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.project-nav-back:hover {
+  color: var(--color-accent);
+}
