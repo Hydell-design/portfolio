@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  /* Tailwind's default text-xs..2xl already match this scale exactly;
+     only the larger sizes need overriding to match the original design. */
+  --text-3xl: 2rem;
+  --text-4xl: 2.5rem;
+  --text-5xl: 3.5rem;
+
+  --color-bg: #ffffff;
+  --color-surface: #f5f5f7;
+  --color-text: #16161a;
+  --color-text-muted: #6e6e76;
+  --color-border: #e2e2e6;
+
+  /* Home page brand accent (blue) */
+  --color-accent: #2563eb;
+  --color-accent-hover: #1d4ed8;
+
+  /* redo-figmaproject accents */
+  --color-avatar: #ff5a3c;
+  --color-upgrade: #b04023;
+  --color-upgrade-tint: #fbf0ed;
+  --color-warm: #6a4200;
+  --color-warm-tint: #ffeccd;
+
+  --color-traffic-close: #ff5f57;
+  --color-traffic-minimize: #febc2e;
+  --color-traffic-fullscreen: #28c840;
+
+  --color-canvas-bg: #f1ece9;
+  --color-canvas-glow: #f2d0b1;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 12px 28px rgba(0, 0, 0, 0.14);
+}
+
+:root {
+  --gradient-1: linear-gradient(135deg, #6366f1, #2563eb);
+  --gradient-2: linear-gradient(135deg, #06b6d4, #0891b2);
+  --gradient-3: linear-gradient(135deg, #f59e0b, #ea580c);
+  --gradient-4: linear-gradient(135deg, #10b981, #059669);
+  --gradient-5: linear-gradient(135deg, #8b5cf6, #ef8146);
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+/* Tailwind has no utility for grid-template-areas, so this one stays hand-written. */
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.4fr;
+  grid-template-rows: repeat(2, minmax(160px, 1fr));
+  grid-template-areas:
+    "a b e"
+    "c d e";
+}
+
+@media (max-width: 900px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+    grid-template-areas:
+      "a"
+      "b"
+      "c"
+      "d"
+      "e";
+  }
+}
+
