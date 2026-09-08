@@ -5,6 +5,11 @@ import { resolve } from "path";
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  server: {
+    watch: {
+      ignored: ["**/Sirev rework/**"],
+    },
+  },
   build: {
     rollupOptions: {
       input: {

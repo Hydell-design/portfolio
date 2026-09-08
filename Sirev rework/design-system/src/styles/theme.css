@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  /* Price/total emphasis size (18-22px range in design-system-brief.md §2) */
+  --text-price: 1.375rem;
+
+  /* Brand (blue) */
+  --color-brand-50: #DEE8FF;
+  --color-brand-100: #C8D9FF;
+  --color-brand-200: #97B7FF;
+  --color-brand-300: #769AEB;
+  --color-brand-400: #5E8AEB;
+  --color-brand-500: #477AEB;
+  --color-brand-600: #2563EB;
+  --color-brand-700: #295CCC;
+  --color-brand-800: #2450B2;
+  --color-brand-900: #1A3980;
+
+  /* Neutral (gray) */
+  --color-neutral-50: #EFF5FF;
+  --color-neutral-100: #DAE4F2;
+  --color-neutral-200: #C3D1E5;
+  --color-neutral-300: #98ADCC;
+  --color-neutral-400: #8598B2;
+  --color-neutral-500: #8592A6;
+  --color-neutral-600: #64748B;
+  --color-neutral-700: #707680;
+  --color-neutral-800: #5A5F66;
+  --color-neutral-900: #303133;
+
+  /* Danger (red) */
+  --color-danger-100: #FFBFB2;
+  --color-danger-500: #E56248;
+  --color-danger-900: #802513;
+
+  /* Warning (amber) */
+  --color-warning-100: #FFE3B2;
+  --color-warning-500: #FFBB46;
+  --color-warning-900: #B27100;
+
+  /* Success (green) */
+  --color-success-100: #CFF29D;
+  --color-success-500: #80D941;
+  --color-success-900: #3C661F;
+
+  --radius-sm: 6px;
+  --radius-lg: 8px;
+
+  --shadow-sm: 0 1px 3px rgba(20, 20, 30, 0.06);
+  --shadow-md: 0 8px 20px rgba(20, 20, 30, 0.10);
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--color-neutral-50);
+}
+
+/* Overflow-only marquee (e.g. hotel name) — content is duplicated once by the
+   component and this scrolls the pair left by exactly 50%, so the loop point
+   is seamless; holds briefly at each end for readability. */
+@keyframes marquee-scroll {
+  0%,
+  10% {
+    transform: translateX(0);
+  }
+  90%,
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: marquee-scroll 8s linear infinite;
+}

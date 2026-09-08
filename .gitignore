@@ -1,2 +1,8 @@
 node_modules/
 dist/
+
+# Sirev rework project: keep the raw reference dump out of git, but track the
+# actual design-system/redesign work in Sirev rework/design-system/
+Sirev rework/Resource Concur/
+Sirev rework/Resource inspo/
+Sirev rework/Context/
